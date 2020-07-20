@@ -1,4 +1,4 @@
-**# Les bugs**
+**Les bugs**
 
 * Correction du bug qui empêchait l'ajout d'un todo : Il y avait une erreur de syntaxe qui appelait la méthode adddItem au lieu de addItem (/js/controller.js:95)
 
