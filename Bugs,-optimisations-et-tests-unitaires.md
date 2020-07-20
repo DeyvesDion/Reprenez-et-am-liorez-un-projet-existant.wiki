@@ -1,11 +1,35 @@
 **# Les bugs**
 
-* Il y avait une erreur de syntaxe qui appelait la méthode adddItem au lieu de addItem (/js/controller.js:95)
+* Correction du bug qui empêchait l'ajout d'un todo : Il y avait une erreur de syntaxe qui appelait la méthode adddItem au lieu de addItem (/js/controller.js:95)
 
 Avant
 
-![Avant](http://deyvesdion.fr/wiki/CaptureTott.PNG)
+![Avant](http://deyvesdion.fr/wiki/CaptureTop.PNG)
 
 Après
 
-![Avant](http://deyvesdion.fr/wiki/CaptureTot.PNG)
+![Après](http://deyvesdion.fr/wiki/CaptureTot.PNG)
+
+* Correction du bug qui empêchait le 'Toggle All' au clic sur la flèche du champ de saisie : Il manquait un id à la checkbox située à gauche du champ de saisie principal, ce qui empêchait au bouton de fonctionner correctement (index.html:28)
+
+Avant
+
+![Avant](http://deyvesdion.fr/wiki/Captureid.PNG)
+
+Après
+
+![Après](http://deyvesdion.fr/wiki/Captureidc.PNG)
+
+* Correction d'un bug où un todo créé pourrait avoir l'ID d'un todo déjà existant. (/js/store.js:83)
+
+Avant
+
+![Avant](http://deyvesdion.fr/wiki/Captured.PNG)
+
+Après
+
+![Après](http://deyvesdion.fr/wiki/Capturedc.PNG)
+
+* Ajout d'un favicon pour ne plus avoir d'erreur 404 : Les navigateurs cherchent par défaut un fichier favicon.ico à la racine du site si aucun favicon n'est mentionné dans les meta du site. Cela implique dont une erreur 404. (index.html:10)
+
+![favicon](http://deyvesdion.fr/wiki/Capturefc.PNG)
