@@ -39,7 +39,7 @@ Après
 **Optimisation**
 
 
-*Modification de la boucle 'for' dans la method 'show' de 'template()'
+*Modification de la boucle 'for' dans la method 'show' de 'template()' (js/template.js)
 
 Avant
 
@@ -52,7 +52,7 @@ Après
 ![Après](http://deyvesdion.fr/wiki/Captureop2.PNG)
 
 
-*Simplification de la suppression des espaces blancs au début et à la fin du title d'un todo'
+*Simplification de la suppression des espaces blancs au début et à la fin du title d'un todo' (js/controller.js)
 
 Avant
 
@@ -63,5 +63,18 @@ Avant
 Après
 
 ![Après](http://deyvesdion.fr/wiki/Captureop4.PNG)
+
+
+*Suppression du 'console.log()' dans la method 'removeItem' de 'Controller()' (js/controller.js)
+
+Avant
+
+
+![Avant](http://deyvesdion.fr/wiki/Captureop5.PNG)
+
+
+Après
+
+![Après](http://deyvesdion.fr/wiki/Captureop6.PNG)
 
 
