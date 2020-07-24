@@ -66,7 +66,7 @@ Après
 ![Après](http://deyvesdion.fr/wiki/Captureop4.PNG)
 
 
-*Suppression du 'console.log()' dans la method 'removeItem' de 'Controller()' (js/controller.js)
+* Suppression du 'console.log()' dans la method 'removeItem' de 'Controller()' (js/controller.js)
 
 Avant
 
@@ -81,61 +81,61 @@ Après
 
 **Les tests**
 
-*Doit afficher des entrées au démarrage :
+* Doit afficher des entrées au démarrage :
 
 
 ![Doit afficher des entrées au démarrage](http://deyvesdion.fr/wiki/Capturet1.PNG)
 
 
-*Doit afficher les entrées actives :
+* Doit afficher les entrées actives :
 
 
 ![Doit afficher les entrées actives](http://deyvesdion.fr/wiki/Capturet2.PNG)
 
 
-*Doit montrer les entrées terminées :
+* Doit montrer les entrées terminées :
 
 
 ![Doit montrer les entrées terminées](http://deyvesdion.fr/wiki/Capturet3.PNG)
 
 
-*Devrait afficher les entrées terminées :
+* Devrait afficher les entrées terminées :
 
 
 ![Devrait afficher les entrées terminées](http://deyvesdion.fr/wiki/Capturet4.PNG)
 
 
-*Doit mettre en évidence le filtre "Tous" par défaut :
+* Doit mettre en évidence le filtre "Tous" par défaut :
 
 
 ![Doit mettre en évidence le filtre "Tous" par défaut](http://deyvesdion.fr/wiki/Capturet5.PNG)
 
 
-*Doit mettre en surbrillance le filtre "Actif" lors du passage à la vue active :
+* Doit mettre en surbrillance le filtre "Actif" lors du passage à la vue active :
 
 
 ![Doit mettre en surbrillance le filtre "Actif" lors du passage à la vue active](http://deyvesdion.fr/wiki/Capturet6.PNG)
 
 
-*Devrait basculer tous les tâches vers terminés :
+* Devrait basculer tous les tâches vers terminés :
 
 
 ![Devrait basculer tous les tâches vers terminés](http://deyvesdion.fr/wiki/Capturet7.PNG)
 
 
-*Devrait mettre à jour la vue :
+* Devrait mettre à jour la vue :
 
 
 ![Devrait mettre à jour la vue](http://deyvesdion.fr/wiki/Capturet8.PNG)
 
 
-*Devrait ajouter une nouvelle tâche au modèle :
+* Devrait ajouter une nouvelle tâche au modèle :
 
 
 ![Devrait ajouter une nouvelle tâche au modèle](http://deyvesdion.fr/wiki/Capturet9.PNG)
 
 
-*Devrait supprimer une entrée du modèle :
+* Devrait supprimer une entrée du modèle :
 
 
 ![Devrait supprimer une entrée du modèle](http://deyvesdion.fr/wiki/Capturet10.PNG)
