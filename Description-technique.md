@@ -51,9 +51,9 @@ L'ajout d'un Todo fait appel au fichier controller.js
 
 C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur.
 
-Lorsqu'on ajoute un Todo on déclanche la méthode : Controller.prototype.addItem
+Lorsque l'utilisateur ajoute un Todo, une méthode se déclanche : Controller.prototype.addItem
 
-Cette méthode insert dans le DOM l'élement que l'on souhaite ajouté
+Cette méthode insert dans le DOM l'élement que l'utilisateur souhaite ajouté.
 
 
 
