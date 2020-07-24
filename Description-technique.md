@@ -43,6 +43,17 @@ Le dossier **test** contient les fameux tests unitaires qui utilise Jasmine.
 * SpecRunner.html : Ceci est la première page qui montre les résultats des tests automatisés qui ont été exécutés sur notre projet. Le contenu de la page est en fonction des tests écrits dans le fichier ControllerSpec.js.
 
 
-**Explication d'une fonctionnalité**
+**Explication d'une fonctionnalité :**
+
+* Ajoute un Todo.
+
+L'ajout d'un Todo fait appel au fichier controller.js
+
+C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur.
+
+Lorsqu'on ajoute un Todo on déclanche la méthode : Controller.prototype.addItem
+
+Cette méthode insert dans le DOM l'élement que l'on souhaite ajouté
+
 
 
