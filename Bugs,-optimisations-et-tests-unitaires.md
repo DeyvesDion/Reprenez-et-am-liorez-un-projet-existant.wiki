@@ -40,7 +40,7 @@ Après
 **Optimisation**
 
 
-*Modification de la boucle 'for' dans la method 'show' de 'template()' (js/template.js)
+* Modification de la boucle 'for' dans la method 'show' de 'template()' (js/template.js)
 
 Avant
 
@@ -53,7 +53,7 @@ Après
 ![Après](http://deyvesdion.fr/wiki/Captureop2.PNG)
 
 
-*Simplification de la suppression des espaces blancs au début et à la fin du title d'un todo' (js/controller.js)
+* Simplification de la suppression des espaces blancs au début et à la fin du title d'un todo' (js/controller.js)
 
 Avant
 
