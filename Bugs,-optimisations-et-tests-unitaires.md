@@ -33,3 +33,19 @@ Après
 * Ajout d'un favicon pour ne plus avoir d'erreur 404 : Les navigateurs cherchent par défaut un fichier favicon.ico à la racine du site si aucun favicon n'est mentionné dans les meta du site. Cela implique dont une erreur 404. (index.html:10)
 
 ![favicon](http://deyvesdion.fr/wiki/Capturefc.PNG)
+
+
+**Optimisation**
+
+*Modification de la boucle 'for' dans la method 'show' de 'template()'
+
+Avant
+
+![Avant](http://deyvesdion.fr/wiki/Captureop1.PNG)
+
+
+Après
+
+![Après](http://deyvesdion.fr/wiki/Captureop2.PNG)
+
+
