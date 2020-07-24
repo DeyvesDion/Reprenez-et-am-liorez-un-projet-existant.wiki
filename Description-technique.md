@@ -43,3 +43,6 @@ Le dossier **test** contient les fameux tests unitaires qui utilise Jasmine.
 * SpecRunner.html : Ceci est la première page qui montre les résultats des tests automatisés qui ont été exécutés sur notre projet. Le contenu de la page est en fonction des tests écrits dans le fichier ControllerSpec.js.
 
 
+**Explication d'une fonctionnalité**
+
+
