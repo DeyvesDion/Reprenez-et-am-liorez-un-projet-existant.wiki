@@ -35,11 +35,14 @@ Après
 ![favicon](http://deyvesdion.fr/wiki/Capturefc.PNG)
 
 
+
 **Optimisation**
+
 
 *Modification de la boucle 'for' dans la method 'show' de 'template()'
 
 Avant
+
 
 ![Avant](http://deyvesdion.fr/wiki/Captureop1.PNG)
 
@@ -47,5 +50,18 @@ Avant
 Après
 
 ![Après](http://deyvesdion.fr/wiki/Captureop2.PNG)
+
+
+*Simplification de la suppression des espaces blancs au début et à la fin du title d'un todo'
+
+Avant
+
+
+![Avant](http://deyvesdion.fr/wiki/Captureop3.PNG)
+
+
+Après
+
+![Après](http://deyvesdion.fr/wiki/Captureop4.PNG)
 
 
