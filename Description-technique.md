@@ -53,7 +53,7 @@ C'est dans ce fichier que les données de la base (Model) et l'affichage du site
 
 Lorsque l'utilisateur ajoute un Todo, une méthode se déclanche : Controller.prototype.addItem
 
-Cette méthode insert dans le DOM l'élement que l'utilisateur souhaite ajouté.
+Cette méthode insert dans le DOM l'élement que l'utilisateur souhaite ajouter.
 
 
 
