@@ -53,6 +53,6 @@ C'est dans ce fichier que les données de la base (Model) et l'affichage du site
 
 Lorsque l'utilisateur ajoute un Todo, une méthode se déclanche : 'addItem' de 'controller()'
 
-Cette méthode insert dans le DOM l'élement que l'utilisateur souhaite ajouter.
+Le nouveau Todo s'enregistre dans le Local storage avec la classe Store et la méthode "save"
 
 
