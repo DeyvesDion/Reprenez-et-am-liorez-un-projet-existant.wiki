@@ -93,16 +93,11 @@ Après
 ![Doit afficher les entrées actives](http://deyvesdion.fr/wiki/Capturet2.PNG)
 
 
-* Doit montrer les entrées terminées :
+* Doit afficher les entrées terminées :
 
 
 ![Doit montrer les entrées terminées](http://deyvesdion.fr/wiki/Capturet3.PNG)
 
-
-* Devrait afficher les entrées terminées :
-
-
-![Devrait afficher les entrées terminées](http://deyvesdion.fr/wiki/Capturet4.PNG)
 
 
 * Doit mettre en évidence le filtre "Tous" par défaut :
@@ -114,10 +109,10 @@ Après
 * Doit mettre en surbrillance le filtre "Actif" lors du passage à la vue active :
 
 
-![Doit mettre en surbrillance le filtre "Actif" lors du passage à la vue active](http://deyvesdion.fr/wiki/Capturet6.PNG)
+![Doit mettre en évidence le filtre "Actif" lors du passage à la vue active](http://deyvesdion.fr/wiki/Capturet6.PNG)
 
 
-* Devrait basculer tous les tâches vers terminés :
+* Devrait basculer toutes les tâches vers terminés :
 
 
 ![Devrait basculer tous les tâches vers terminés](http://deyvesdion.fr/wiki/Capturet7.PNG)
